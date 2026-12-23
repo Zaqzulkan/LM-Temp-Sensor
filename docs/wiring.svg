@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" font-family="Verdana,Arial,sans-serif">
+<rect width="720" height="250" rx="10" fill="#f6f3ea"/>
+<rect x="40" y="35" width="230" height="180" rx="10" fill="#0f6b74"/><text x="60" y="118" font-size="20" font-weight="bold" fill="#fff">Arduino UNO</text>
+<rect x="480" y="35" width="200" height="180" rx="10" fill="#2f3440"/>
+<text x="580" y="118" font-size="18" font-weight="bold" fill="#fff" text-anchor="middle">LM35</text><text x="580" y="142" font-size="13" fill="#cfd3dc" text-anchor="middle">10 mV per degree Celsius</text>
+<line x1="270" y1="70.0" x2="480" y2="70.0" stroke="#c93636" stroke-width="5"/>
+<circle cx="270" cy="70.0" r="7" fill="#e3b341" stroke="#6b4e12" stroke-width="2"/>
+<circle cx="480" cy="70.0" r="7" fill="#e3b341" stroke="#6b4e12" stroke-width="2"/>
+<text x="288" y="61.0" font-size="14" fill="#222">5V</text><text x="462" y="61.0" font-size="14" fill="#222" text-anchor="end">VS</text>
+<line x1="270" y1="125.0" x2="480" y2="125.0" stroke="#d98a1f" stroke-width="5"/>
+<circle cx="270" cy="125.0" r="7" fill="#e3b341" stroke="#6b4e12" stroke-width="2"/>
+<circle cx="480" cy="125.0" r="7" fill="#e3b341" stroke="#6b4e12" stroke-width="2"/>
+<text x="288" y="116.0" font-size="14" fill="#222">A2</text><text x="462" y="116.0" font-size="14" fill="#222" text-anchor="end">OUT</text>
+<line x1="270" y1="180.0" x2="480" y2="180.0" stroke="#222222" stroke-width="5"/>
+<circle cx="270" cy="180.0" r="7" fill="#e3b341" stroke="#6b4e12" stroke-width="2"/>
+<circle cx="480" cy="180.0" r="7" fill="#e3b341" stroke="#6b4e12" stroke-width="2"/>
+<text x="288" y="171.0" font-size="14" fill="#222">GND</text><text x="462" y="171.0" font-size="14" fill="#222" text-anchor="end">GND</text>
+</svg>
